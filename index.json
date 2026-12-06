@@ -1,0 +1,71 @@
+{
+ "schema": "civic-perks.osm-places/country/2/index",
+ "country": {
+  "iso": "CM",
+  "name": "Cameroon"
+ },
+ "at": "2026-12-06T07:59:36Z",
+ "source": "OpenStreetMap, Geofabrik extract",
+ "license": "ODbL-1.0",
+ "attribution": "\u00a9 OpenStreetMap contributors",
+ "count": 63091,
+ "parts": [
+  {
+   "file": "places/part-0001.json",
+   "count": 12912,
+   "bytes": 899747,
+   "south": 1.6144,
+   "north": 3.8698
+  },
+  {
+   "file": "places/part-0002.json",
+   "count": 13614,
+   "bytes": 899763,
+   "south": 3.8697,
+   "north": 3.9021
+  },
+  {
+   "file": "places/part-0003.json",
+   "count": 12699,
+   "bytes": 899735,
+   "south": 3.902,
+   "north": 4.1527
+  },
+  {
+   "file": "places/part-0004.json",
+   "count": 12563,
+   "bytes": 899737,
+   "south": 4.1526,
+   "north": 7.3289
+  },
+  {
+   "file": "places/part-0005.json",
+   "count": 11303,
+   "bytes": 815487,
+   "south": 7.3289,
+   "north": 13.1977
+  }
+ ],
+ "bytes": 4414469,
+ "maxBytesPerPart": 900000,
+ "row": "[id, lat, lon, name, kind]",
+ "cities": {
+  "count": 13555,
+  "parts": [
+   {
+    "file": "cities/part-0001.json",
+    "count": 13555,
+    "bytes": 876692,
+    "south": 1.6731,
+    "north": 12.9692
+   }
+  ],
+  "bytes": 876692,
+  "row": "[id, lat, lon, name, kind]",
+  "kinds": "city, town, village, hamlet, isolated_dwelling, locality, farm, allotments, borough, suburb, quarter, neighbourhood, city_block, plot"
+ },
+ "repository": "civic-perks-osm-cm",
+ "repositoryOf": 1,
+ "repositoryIndex": 1,
+ "cells": 6773
+}

@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":4.05,"west":10.57,"north":4.06,"east":10.58},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/3206102802",4.05087,10.57055,"Ecole","amenity/school"],["way/786152740",4.05379,10.57024,"Centre de santé","amenity/doctors"]]}
